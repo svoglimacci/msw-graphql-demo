@@ -1,6 +1,6 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Google Slides : https://docs.google.com/presentation/d/1T_OeRPBPxmhWYxVIz29Vziwq09rbai6O-db0PbFWnSs/edit?slide=id.g387f9704430_0_220#slide=id.g387f9704430_0_220
 
 Currently, two official plugins are available:
 
