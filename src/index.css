@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Star Wars stars background */
+.starwars-bg {
+  background: #000 url("src/assets/stardust.png");
+  background-repeat: repeat;
+  background-size: auto;
+  min-height: 100vh;
+}
+
+.byline span {
+  display: inline-block;
+}
+
+img {
+  width: 100%;
+}
+
+.byline {
+  color: #fff;
+  font-family: "ITC Serif Gothic", Lato;
+  font-size: 2.25em;
+  letter-spacing: 0.4em;
+  text-align: center;
+  text-transform: uppercase;
+}
